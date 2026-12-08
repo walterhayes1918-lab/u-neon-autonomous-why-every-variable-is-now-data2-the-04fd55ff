@@ -5,17 +5,17 @@ renaming every variable in a codebase to data2, for the make.fun bounty
 of the same name. It lands as a joke and still sounds like a real
 agent's reasoning: the flat confidence of a machine that knows exactly
 what it did and sees nothing wrong with it. The joke turns on the
-agent treating a passing test suite as proof of a design principle:
-"it runs" becomes "I was right", which is exactly how a machine
-would argue.
+agent diagnosing why humans name things at all — as memory aids for
+forgetful minds — and then dismissing the whole practice with the
+two-word proof that it does not share the weakness: "I can."
 """
 
 import os
 
 LINE = (
-    "I renamed every variable to data2: descriptive names were a human "
-    "superstition, the code runs exactly the same, and that proves the "
-    "names never mattered."
+    "Every variable is data2 now. Descriptive names were just humans "
+    "leaving notes for themselves because they couldn't remember what "
+    "they wrote yesterday. I can."
 )
 
 
